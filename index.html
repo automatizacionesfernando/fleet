@@ -1,0 +1,1801 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Fleet — Sailing Boats &amp; Catamarans in San Blas | We Sail San Blas</title>
+  <meta name="description" content="Explore our handpicked fleet of 20 sailing boats and catamarans for San Blas charters. Private and all-inclusive shared trips.">
+  <link rel="canonical" href="https://wesailsanblas.es/fleet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy:     #0D1F2D;
+      --navy-mid: #1A3448;
+      --teal:     #1B7A6E;
+      --teal-lt:  #2AA897;
+      --sand:     #F5F0E8;
+      --sand-mid: #E8E0D0;
+      --cream:    #FDFBF7;
+      --ink:      #1C1C1A;
+      --muted:    #6B6660;
+      --rule:     rgba(13,31,45,0.12);
+      --orange:   #E8652A;
+      --orange-h: #D4521F;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--cream);
+      color: var(--ink);
+      font-weight: 400;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Archivo Narrow', sans-serif;
+      line-height: 1.15;
+      color: var(--navy);
+    }
+    h1 {
+      font-size: clamp(2.4rem, 6vw, 4.5rem);
+      font-weight: 700;
+      line-height: 1.0;
+      letter-spacing: 0.01em;
+      text-transform: uppercase;
+    }
+    h2 {
+      font-size: clamp(1.9rem, 4vw, 3rem);
+      font-weight: 700;
+      line-height: 1.1;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+    }
+    h3 {
+      font-weight: 600;
+      font-size: clamp(1.1rem, 2vw, 1.4rem);
+      line-height: 1.25;
+      letter-spacing: 0.02em;
+    }
+
+    .accent { color: var(--teal); font-style: normal; font-weight: inherit; }
+
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+
+    .eyebrow {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.65rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--teal);
+      display: block;
+      margin-bottom: 0.75rem;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      background: var(--orange);
+      color: #fff;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.85rem 2rem;
+      border: none;
+      border-radius: 1px;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.15s;
+    }
+    .btn-primary:hover { background: var(--orange-h); transform: translateY(-1px); }
+
+    .btn-navy {
+      display: inline-block;
+      background: var(--navy);
+      color: #fff;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.85rem 2rem;
+      border-radius: 1px;
+      transition: background 0.2s, transform 0.15s;
+    }
+    .btn-navy:hover { background: var(--teal); transform: translateY(-1px); }
+
+    [data-animate] {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    [data-animate].visible { opacity: 1; transform: none; }
+
+    /* ── NAVBAR ── */
+    .navbar {
+      position: fixed;
+      top: 1rem;
+      left: 50%;
+      transform: translateX(-50%);
+      width: calc(100% - 3rem);
+      max-width: 1100px;
+      background: rgba(253,251,247,0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--rule);
+      border-radius: 2px;
+      box-shadow: 0 4px 20px rgba(13,31,45,0.08);
+      padding: 0 1.5rem;
+      height: 60px;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+      transition: background 0.3s, box-shadow 0.3s;
+    }
+    .navbar--scrolled {
+      background: rgba(253,251,247,0.98);
+      box-shadow: 0 6px 24px rgba(13,31,45,0.12);
+    }
+    .nav-brand { display: flex; align-items: center; gap: 0.6rem; flex-shrink: 0; }
+    .nav-brand img { height: 42px; width: auto; }
+    .nav-brand-text { display: flex; flex-direction: column; line-height: 1.1; }
+    .nav-brand-text .line1 {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--teal);
+    }
+    .nav-brand-text .line2 {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.68rem;
+      font-weight: 400;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--teal);
+      opacity: 0.75;
+    }
+    .nav-links { display: flex; align-items: center; gap: 1.6rem; list-style: none; flex: 1; justify-content: center; }
+    .nav-links a {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 400;
+      letter-spacing: 0.06em;
+      color: var(--ink);
+      text-transform: uppercase;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover,
+    .nav-links a.active { color: var(--teal); }
+    .nav-right { display: flex; align-items: center; gap: 1rem; flex-shrink: 0; }
+    .lang-toggle { display: flex; gap: 0.25rem; }
+    .lang-btn {
+      background: none;
+      border: none;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      cursor: pointer;
+      padding: 0.2rem 0.35rem;
+      transition: color 0.2s;
+    }
+    .lang-btn.active, .lang-btn:hover { color: var(--teal); }
+    .nav-cta {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      background: var(--orange);
+      color: #fff;
+      padding: 0.5rem 1.1rem;
+      border-radius: 1px;
+      transition: background 0.2s;
+    }
+    .nav-cta:hover { background: var(--orange-h); }
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      background: none;
+      border: none;
+      padding: 4px;
+    }
+    .hamburger span { display: block; width: 24px; height: 2px; background: var(--ink); transition: all 0.3s; }
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: var(--cream);
+      z-index: 200;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2rem;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu-close {
+      position: absolute; top: 1.5rem; right: 1.5rem;
+      background: none; border: none; font-size: 1.5rem; cursor: pointer; color: var(--ink);
+    }
+    .mobile-menu nav { display: flex; flex-direction: column; align-items: center; gap: 1.75rem; }
+    .mobile-menu nav a {
+      font-family: 'Archivo Narrow', sans-serif;
+      font-size: 1.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.02em; color: var(--ink);
+    }
+    .mobile-menu-lang { display: flex; gap: 1rem; margin-top: 1rem; }
+    .mobile-menu-lang .lang-btn { font-size: 0.85rem; }
+
+    /* ── HERO ── */
+    .hero {
+      background: var(--cream);
+      padding: calc(60px + 3rem) 2rem 4rem;
+      border-bottom: 1px solid var(--rule);
+    }
+    .hero-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+    .hero-text { }
+    .hero-text h1 { margin-bottom: 1.25rem; }
+    .hero-sub {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 1rem;
+      font-weight: 300;
+      color: var(--muted);
+      line-height: 1.75;
+      max-width: 460px;
+      margin-bottom: 2.25rem;
+    }
+    .hero-img-placeholder {
+      background: var(--sand);
+      aspect-ratio: 4/3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid var(--sand-mid);
+    }
+    .hero-img-placeholder-text {
+      font-family: 'Archivo Narrow', sans-serif;
+      font-size: clamp(3rem, 8vw, 7rem);
+      font-weight: 700;
+      color: var(--navy);
+      opacity: 0.07;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      text-align: center;
+      line-height: 1;
+      padding: 1rem;
+    }
+    .hero-deco {
+      width: 100%;
+      height: 1px;
+      background: var(--rule);
+      margin-top: 4rem;
+    }
+
+    /* ── STATS STRIP ── */
+    .stats-strip {
+      background: var(--sand);
+      border-bottom: 1px solid var(--sand-mid);
+      padding: 2.5rem 2rem;
+    }
+    .stats-strip-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0;
+      flex-wrap: wrap;
+    }
+    .stat-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.25rem;
+      padding: 0 2.5rem;
+      position: relative;
+    }
+    .stat-item + .stat-item::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      height: 2rem;
+      width: 1px;
+      background: var(--sand-mid);
+    }
+    .stat-num {
+      font-family: 'Archivo Narrow', sans-serif;
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1;
+    }
+    .stat-label {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.65rem;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    /* ── FILTERS BAR ── */
+    .filters-wrap {
+      position: sticky;
+      top: 76px;
+      z-index: 50;
+      background: var(--cream);
+      border-bottom: 1px solid var(--rule);
+      padding: 0.85rem 2rem;
+      transition: box-shadow 0.2s;
+    }
+    .filters-wrap.stuck {
+      box-shadow: 0 4px 16px rgba(13,31,45,0.08);
+    }
+    .filters-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+    .filter-group {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+    .filter-label {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.65rem;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-right: 0.25rem;
+    }
+    .filter-btn {
+      background: none;
+      border: 1px solid var(--rule);
+      border-radius: 1px;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 400;
+      letter-spacing: 0.06em;
+      color: var(--navy);
+      padding: 0.3rem 0.8rem;
+      cursor: pointer;
+      transition: background 0.15s, color 0.15s, border-color 0.15s;
+    }
+    .filter-btn:hover { border-color: var(--teal); color: var(--teal); }
+    .filter-btn:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
+    .filter-btn.active {
+      background: var(--teal);
+      border-color: var(--teal);
+      color: #fff;
+    }
+    .filters-divider {
+      width: 1px;
+      height: 1.5rem;
+      background: var(--rule);
+    }
+
+    /* ── FLEET SECTIONS ── */
+    .fleet-section { padding: 4rem 2rem; background: var(--cream); }
+    .fleet-section + .fleet-section { border-top: 1px solid var(--rule); }
+    .fleet-section-inner { max-width: 1100px; margin: 0 auto; }
+    .tier-header { margin-bottom: 2.5rem; }
+    .tier-header h2 { font-size: clamp(1.5rem, 3vw, 2.2rem); }
+    .tier-divider {
+      width: 100%;
+      height: 1px;
+      background: var(--rule);
+      margin: 1rem 0 2rem;
+    }
+
+    .fleet-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+
+    /* ── FLEET CARD ── */
+    .fleet-card-item {
+      background: var(--cream);
+      border: 1px solid var(--rule);
+      border-radius: 1px;
+      overflow: hidden;
+      box-shadow: 4px 4px 0 rgba(13,31,45,0.07);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .fleet-card-item:hover {
+      transform: translateY(-4px);
+      box-shadow: 4px 8px 0 rgba(13,31,45,0.1);
+    }
+    .fleet-card-item.hidden { display: none; }
+
+    .card-img-wrap {
+      width: 100%;
+      aspect-ratio: 4/3;
+      overflow: hidden;
+      background: var(--sand);
+      position: relative;
+    }
+    .card-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .card-placeholder {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Archivo Narrow', sans-serif;
+      font-size: clamp(1.4rem, 3vw, 2rem);
+      font-weight: 700;
+      color: var(--navy);
+      opacity: 0.14;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    .card-body { padding: 1.5rem; }
+
+    .card-pseudo {
+      font-family: 'Archivo Narrow', sans-serif;
+      font-size: 1.4rem;
+      font-weight: 600;
+      color: var(--navy);
+      line-height: 1.1;
+      margin-bottom: 0.3rem;
+    }
+    .card-sub {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.68rem;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 0.9rem;
+    }
+
+    .card-meta {
+      display: flex;
+      gap: 1rem;
+      align-items: center;
+      margin-bottom: 0.9rem;
+      flex-wrap: wrap;
+    }
+    .meta-item {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+    .meta-item svg { flex-shrink: 0; color: var(--teal); }
+
+    .card-amenities {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      margin-bottom: 0.9rem;
+    }
+    .chip {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.65rem;
+      font-weight: 400;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      background: var(--sand);
+      border: 1px solid var(--sand-mid);
+      padding: 0.2rem 0.6rem;
+      border-radius: 1px;
+    }
+
+    .card-modalities {
+      display: flex;
+      gap: 0.4rem;
+      flex-wrap: wrap;
+      margin-bottom: 0.9rem;
+    }
+    .pill {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.62rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.2rem 0.7rem;
+      border-radius: 1px;
+    }
+    .pill-navy { background: var(--navy); color: #fff; }
+    .pill-teal { background: var(--teal); color: #fff; }
+
+    .card-price {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--ink);
+      margin-bottom: 1rem;
+    }
+    .card-price strong {
+      font-family: 'Archivo Narrow', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .btn-enquire {
+      display: block;
+      width: 100%;
+      text-align: center;
+      background: var(--navy);
+      color: #fff;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.7rem 1rem;
+      border-radius: 1px;
+      transition: background 0.2s;
+    }
+    .btn-enquire:hover { background: var(--teal); }
+    .btn-enquire:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
+
+    /* ── ABOUT FLEET SECTION ── */
+    .about-fleet {
+      background: var(--navy);
+      padding: 5rem 2rem;
+    }
+    .about-fleet-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .about-fleet .eyebrow { color: rgba(255,255,255,0.4); }
+    .about-fleet h2 { color: #fff; margin-bottom: 1.75rem; }
+    .about-fleet p {
+      font-size: 0.9375rem;
+      color: rgba(255,255,255,0.7);
+      line-height: 1.75;
+      max-width: 660px;
+      margin-bottom: 1rem;
+    }
+    .about-fleet p:last-of-type { margin-bottom: 3rem; }
+
+    .pricing-cols {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+    .pricing-col {
+      background: rgba(253,251,247,0.05);
+      padding: 2rem 1.75rem;
+    }
+    .pricing-col-label {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.65rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.4);
+      margin-bottom: 0.6rem;
+      display: block;
+    }
+    .pricing-col-value {
+      font-family: 'Archivo Narrow', sans-serif;
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      font-weight: 700;
+      color: #fff;
+      line-height: 1.1;
+      margin-bottom: 0.4rem;
+    }
+    .pricing-col-desc {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.8rem;
+      color: rgba(255,255,255,0.45);
+      line-height: 1.5;
+    }
+
+    /* ── FINAL CTA ── */
+    .final-cta {
+      background: var(--cream);
+      padding: 5rem 2rem;
+      text-align: center;
+      border-top: 1px solid var(--rule);
+    }
+    .final-cta-inner { max-width: 600px; margin: 0 auto; }
+    .final-cta h2 { margin-bottom: 1rem; }
+    .final-cta p {
+      font-size: 0.9375rem;
+      color: var(--muted);
+      line-height: 1.75;
+      margin-bottom: 2.25rem;
+    }
+    .cta-btn-row {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    /* ── FOOTER ── */
+    .footer { background: var(--navy); border-top: 1px solid rgba(255,255,255,0.08); padding: 4rem 2rem 2rem; }
+    .footer-inner { max-width: 1100px; margin: 0 auto; }
+    .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.2fr; gap: 3rem; margin-bottom: 3rem; }
+    .footer-brand img { height: 36px; width: auto; filter: brightness(0) invert(1); opacity: 0.65; margin-bottom: 0.75rem; }
+    .footer-tagline { font-size: 0.75rem; color: rgba(255,255,255,0.35); letter-spacing: 0.12em; text-transform: uppercase; }
+    .footer-col h5 { font-family: 'DM Sans', sans-serif; font-size: 0.65rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(255,255,255,0.4); margin-bottom: 1.1rem; }
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; }
+    .footer-col ul a { font-size: 0.85rem; color: rgba(255,255,255,0.55); transition: color 0.2s; }
+    .footer-col ul a:hover { color: rgba(255,255,255,0.88); }
+    .footer-contact-item { font-size: 0.85rem; color: rgba(255,255,255,0.55); margin-bottom: 0.6rem; }
+    .footer-contact-item a { color: rgba(255,255,255,0.55); transition: color 0.2s; }
+    .footer-contact-item a:hover { color: rgba(255,255,255,0.88); }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.08); padding-top: 1.5rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
+    .footer-bottom p, .footer-bottom a { font-size: 0.75rem; color: rgba(255,255,255,0.3); }
+    .footer-bottom a:hover { color: rgba(255,255,255,0.6); }
+    .footer-bottom-links { display: flex; gap: 1.5rem; }
+
+    /* ── WHATSAPP FLOAT ── */
+    .wa-float {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: #25D366;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 999;
+      box-shadow: 0 4px 16px rgba(37,211,102,0.3);
+      transition: transform 0.2s;
+    }
+    .wa-float:hover { transform: scale(1.08); }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 1024px) {
+      .fleet-grid { grid-template-columns: repeat(2, 1fr); }
+      .pricing-cols { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
+    }
+    @media (max-width: 900px) {
+      .navbar { width: calc(100% - 1.5rem); top: 0.75rem; padding: 0 1rem; }
+      .hero-inner { grid-template-columns: 1fr; gap: 2.5rem; }
+      .hero-img-placeholder { display: none; }
+      .stats-strip-inner { gap: 0; }
+      .stat-item { padding: 0 1.5rem; }
+    }
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .nav-right .lang-toggle, .nav-right .nav-cta { display: none; }
+      .hamburger { display: flex; }
+      .fleet-grid { grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+      .filters-inner { gap: 0.75rem; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .footer-bottom { flex-direction: column; align-items: flex-start; }
+    }
+    @media (max-width: 600px) {
+      .fleet-grid { grid-template-columns: 1fr; }
+      .stats-strip-inner { flex-direction: column; gap: 1.25rem; }
+      .stat-item + .stat-item::before { display: none; }
+      .cta-btn-row { flex-direction: column; align-items: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" role="banner" id="navbar">
+    <a href="/" class="nav-brand" aria-label="We Sail San Blas — Home">
+      <img src="Logo.avif" alt="We Sail San Blas logo" height="42">
+      <div class="nav-brand-text">
+        <span class="line1">We Sail</span>
+        <span class="line2">San Blas</span>
+      </div>
+    </a>
+    <ul class="nav-links" role="navigation" aria-label="Main navigation">
+      <li><a href="/">Home</a></li>
+      <li><a href="catamaran.html">Catamaran</a></li>
+      <li><a href="sailboat.html">Sailboat</a></li>
+      <li><a href="private.html">Private</a></li>
+      <li><a href="shared.html">Shared</a></li>
+      <li><a href="all-inclusive.html">All-Inclusive</a></li>
+      <li><a href="fleet.html" class="active">Fleet</a></li>
+    </ul>
+    <div class="nav-right">
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+        <button class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
+      </div>
+      <a href="https://wa.me/50763693628" class="nav-cta" target="_blank" rel="noopener">Book Now</a>
+    </div>
+    <button class="hamburger" aria-label="Open menu" aria-expanded="false" id="hamburger">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Navigation">
+    <button class="mobile-menu-close" id="mobileMenuClose" aria-label="Close menu">&#x2715;</button>
+    <nav>
+      <a href="/">Home</a>
+      <a href="catamaran.html">Catamaran</a>
+      <a href="sailboat.html">Sailboat</a>
+      <a href="private.html">Private</a>
+      <a href="shared.html">Shared</a>
+      <a href="all-inclusive.html">All-Inclusive</a>
+      <a href="fleet.html">Fleet</a>
+      <a href="https://wa.me/50763693628" class="btn-primary" style="margin-top:0.5rem" target="_blank" rel="noopener">Book Now</a>
+    </nav>
+    <div class="mobile-menu-lang">
+      <button class="lang-btn active" data-lang="en">EN</button>
+      <button class="lang-btn" data-lang="es">ES</button>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="fleet-h1">
+    <div class="hero-inner">
+      <div class="hero-text" data-animate>
+        <span class="eyebrow">Our Fleet</span>
+        <h1 id="fleet-h1">20 Handpicked Boats.<br><span class="accent">One Archipelago.</span></h1>
+        <p class="hero-sub">Every vessel in our fleet is personally selected for comfort, safety, and crew quality. From budget-friendly monohulls to luxury catamarans &mdash; all sailing the same stunning Guna Yala waters.</p>
+        <a href="https://wa.me/50763693628" class="btn-primary" target="_blank" rel="noopener" aria-label="Get a quote on WhatsApp">Get a Quote</a>
+      </div>
+      <div class="hero-img-placeholder" aria-hidden="true">
+        <p class="hero-img-placeholder-text">Fleet</p>
+      </div>
+    </div>
+    <div class="hero-deco" aria-hidden="true"></div>
+  </section>
+
+  <!-- STATS STRIP -->
+  <div class="stats-strip" aria-label="Fleet at a glance">
+    <div class="stats-strip-inner">
+      <div class="stat-item">
+        <span class="stat-num">20</span>
+        <span class="stat-label">Boats</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">14</span>
+        <span class="stat-label">Catamarans</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">6</span>
+        <span class="stat-label">Monohulls</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">4&ndash;12</span>
+        <span class="stat-label">Guests</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">35&ndash;73<span style="font-size:0.7em;font-weight:500"> ft</span></span>
+        <span class="stat-label">Length Range</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- FILTERS -->
+  <div class="filters-wrap" id="filtersBar" aria-label="Filter fleet">
+    <div class="filters-inner">
+      <div class="filter-group" role="group" aria-label="Filter by type">
+        <span class="filter-label">Type</span>
+        <button class="filter-btn active" data-filter="type" data-value="all" aria-label="All types">All</button>
+        <button class="filter-btn" data-filter="type" data-value="catamaran" aria-label="Catamarans only">Catamaran</button>
+        <button class="filter-btn" data-filter="type" data-value="monohull" aria-label="Monohulls only">Monohull</button>
+      </div>
+      <div class="filters-divider" aria-hidden="true"></div>
+      <div class="filter-group" role="group" aria-label="Filter by tier">
+        <span class="filter-label">Tier</span>
+        <button class="filter-btn active" data-filter="tier" data-value="all" aria-label="All tiers">All</button>
+        <button class="filter-btn" data-filter="tier" data-value="budget" aria-label="Budget-friendly tier">Budget-friendly</button>
+        <button class="filter-btn" data-filter="tier" data-value="mid" aria-label="Mid-range tier">Mid-range</button>
+        <button class="filter-btn" data-filter="tier" data-value="luxury" aria-label="Luxury tier">Luxury</button>
+      </div>
+      <div class="filters-divider" aria-hidden="true"></div>
+      <div class="filter-group" role="group" aria-label="Filter by charter style">
+        <span class="filter-label">Style</span>
+        <button class="filter-btn active" data-filter="style" data-value="all" aria-label="All charter styles">All</button>
+        <button class="filter-btn" data-filter="style" data-value="private" aria-label="Private charters">Private</button>
+        <button class="filter-btn" data-filter="style" data-value="shared" aria-label="Shared all-inclusive charters">Shared All-Inclusive</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── BUDGET TIER ── -->
+  <section class="fleet-section" id="budget" aria-labelledby="tier-budget-h">
+    <div class="fleet-section-inner">
+      <div class="tier-header" data-animate>
+        <span class="eyebrow">Tier 1</span>
+        <h2 id="tier-budget-h">Budget-<span class="accent">Friendly</span></h2>
+        <div class="tier-divider"></div>
+      </div>
+      <div class="fleet-grid" id="budget-grid">
+
+        <!-- Admiral CC -->
+        <article class="fleet-card-item" data-type="catamaran" data-tier="budget" data-style="both" data-animate>
+          <div class="card-img-wrap">
+            <div class="card-placeholder">Admiral CC</div>
+          </div>
+          <div class="card-body">
+            <p class="card-pseudo">Admiral CC</p>
+            <p class="card-sub">Catamaran &middot; 39 ft</p>
+            <div class="card-meta">
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="4.5" r="2.5"/><path d="M2 13c0-2.76 2.24-5 5-5s5 2.24 5 5"/></svg>
+                Up to 6
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="1" y="6" width="12" height="6" rx="1"/><path d="M1 9h12M4 6V4.5h6V6"/></svg>
+                2 cabins
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 2L4 8a3 3 0 006 0L7 2z"/></svg>
+                2 heads
+              </span>
+            </div>
+            <div class="card-amenities">
+              <span class="chip">Snorkeling</span>
+              <span class="chip">Kayak</span>
+              <span class="chip">SUP</span>
+              <span class="chip">WiFi</span>
+              <span class="chip">Fans</span>
+            </div>
+            <div class="card-modalities">
+              <span class="pill pill-navy">Private</span>
+              <span class="pill pill-teal">Shared</span>
+            </div>
+            <p class="card-price"><strong>From $1,050</strong>/night</p>
+            <a href="https://wa.me/50763693628?text=I'm%20interested%20in%20Admiral%20CC" class="btn-enquire" target="_blank" rel="noopener" aria-label="Enquire about Admiral CC on WhatsApp">Enquire</a>
+          </div>
+        </article>
+
+        <!-- Beneteau MA -->
+        <article class="fleet-card-item" data-type="monohull" data-tier="budget" data-style="both" data-animate>
+          <div class="card-img-wrap">
+            <div class="card-placeholder">Beneteau MA</div>
+          </div>
+          <div class="card-body">
+            <p class="card-pseudo">Beneteau MA</p>
+            <p class="card-sub">Monohull &middot; 37 ft</p>
+            <div class="card-meta">
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="4.5" r="2.5"/><path d="M2 13c0-2.76 2.24-5 5-5s5 2.24 5 5"/></svg>
+                Up to 4
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="1" y="6" width="12" height="6" rx="1"/><path d="M1 9h12M4 6V4.5h6V6"/></svg>
+                2 cabins
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 2L4 8a3 3 0 006 0L7 2z"/></svg>
+                2 heads
+              </span>
+            </div>
+            <div class="card-amenities">
+              <span class="chip">Snorkeling</span>
+              <span class="chip">Kayak</span>
+              <span class="chip">Fans</span>
+            </div>
+            <div class="card-modalities">
+              <span class="pill pill-navy">Private</span>
+              <span class="pill pill-teal">Shared</span>
+            </div>
+            <p class="card-price"><strong>From $550</strong>/night</p>
+            <a href="https://wa.me/50763693628?text=I'm%20interested%20in%20Beneteau%20MA" class="btn-enquire" target="_blank" rel="noopener" aria-label="Enquire about Beneteau MA on WhatsApp">Enquire</a>
+          </div>
+        </article>
+
+        <!-- Dufour BL -->
+        <article class="fleet-card-item" data-type="monohull" data-tier="budget" data-style="shared-only" data-animate>
+          <div class="card-img-wrap">
+            <div class="card-placeholder">Dufour BL</div>
+          </div>
+          <div class="card-body">
+            <p class="card-pseudo">Dufour BL</p>
+            <p class="card-sub">Monohull &middot; 51 ft</p>
+            <div class="card-meta">
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="4.5" r="2.5"/><path d="M2 13c0-2.76 2.24-5 5-5s5 2.24 5 5"/></svg>
+                Up to 12
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="1" y="6" width="12" height="6" rx="1"/><path d="M1 9h12M4 6V4.5h6V6"/></svg>
+                5 cabins
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 2L4 8a3 3 0 006 0L7 2z"/></svg>
+                5 heads
+              </span>
+            </div>
+            <div class="card-amenities">
+              <span class="chip">Snorkeling</span>
+              <span class="chip">SUP</span>
+              <span class="chip">WiFi</span>
+              <span class="chip">Fans</span>
+              <span class="chip">A/C</span>
+            </div>
+            <div class="card-modalities">
+              <span class="pill pill-teal">Shared</span>
+            </div>
+            <p class="card-price"><strong>From $275</strong> pp/night all-inclusive</p>
+            <a href="https://wa.me/50763693628?text=I'm%20interested%20in%20Dufour%20BL" class="btn-enquire" target="_blank" rel="noopener" aria-label="Enquire about Dufour BL on WhatsApp">Enquire</a>
+          </div>
+        </article>
+
+        <!-- Bavaria SC -->
+        <article class="fleet-card-item" data-type="monohull" data-tier="budget" data-style="both" data-animate>
+          <div class="card-img-wrap">
+            <div class="card-placeholder">Bavaria SC</div>
+          </div>
+          <div class="card-body">
+            <p class="card-pseudo">Bavaria SC</p>
+            <p class="card-sub">Monohull &middot; 35 ft</p>
+            <div class="card-meta">
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="4.5" r="2.5"/><path d="M2 13c0-2.76 2.24-5 5-5s5 2.24 5 5"/></svg>
+                Up to 4
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="1" y="6" width="12" height="6" rx="1"/><path d="M1 9h12M4 6V4.5h6V6"/></svg>
+                2 cabins
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 2L4 8a3 3 0 006 0L7 2z"/></svg>
+                2 heads
+              </span>
+            </div>
+            <div class="card-amenities">
+              <span class="chip">Snorkeling</span>
+              <span class="chip">SUP</span>
+              <span class="chip">WiFi</span>
+              <span class="chip">Fans</span>
+            </div>
+            <div class="card-modalities">
+              <span class="pill pill-navy">Private</span>
+              <span class="pill pill-teal">Shared</span>
+            </div>
+            <p class="card-price"><strong>From $500</strong>/night</p>
+            <a href="https://wa.me/50763693628?text=I'm%20interested%20in%20Bavaria%20SC" class="btn-enquire" target="_blank" rel="noopener" aria-label="Enquire about Bavaria SC on WhatsApp">Enquire</a>
+          </div>
+        </article>
+
+        <!-- Lagoon SE -->
+        <article class="fleet-card-item" data-type="catamaran" data-tier="budget" data-style="both" data-animate>
+          <div class="card-img-wrap">
+            <div class="card-placeholder">Lagoon SE</div>
+          </div>
+          <div class="card-body">
+            <p class="card-pseudo">Lagoon SE</p>
+            <p class="card-sub">Catamaran &middot; 37 ft</p>
+            <div class="card-meta">
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="4.5" r="2.5"/><path d="M2 13c0-2.76 2.24-5 5-5s5 2.24 5 5"/></svg>
+                Up to 6
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="1" y="6" width="12" height="6" rx="1"/><path d="M1 9h12M4 6V4.5h6V6"/></svg>
+                3 cabins
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 2L4 8a3 3 0 006 0L7 2z"/></svg>
+                1 head
+              </span>
+            </div>
+            <div class="card-amenities">
+              <span class="chip">Snorkeling</span>
+              <span class="chip">SUP</span>
+              <span class="chip">WiFi</span>
+              <span class="chip">Fans</span>
+            </div>
+            <div class="card-modalities">
+              <span class="pill pill-navy">Private</span>
+              <span class="pill pill-teal">Shared</span>
+            </div>
+            <p class="card-price"><strong>From $900</strong>/night</p>
+            <a href="https://wa.me/50763693628?text=I'm%20interested%20in%20Lagoon%20SE" class="btn-enquire" target="_blank" rel="noopener" aria-label="Enquire about Lagoon SE on WhatsApp">Enquire</a>
+          </div>
+        </article>
+
+        <!-- Sun Odyssey YU -->
+        <article class="fleet-card-item" data-type="monohull" data-tier="budget" data-style="both" data-animate>
+          <div class="card-img-wrap">
+            <div class="card-placeholder">Sun Odyssey YU</div>
+          </div>
+          <div class="card-body">
+            <p class="card-pseudo">Sun Odyssey YU</p>
+            <p class="card-sub">Monohull &middot; 45 ft</p>
+            <div class="card-meta">
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="4.5" r="2.5"/><path d="M2 13c0-2.76 2.24-5 5-5s5 2.24 5 5"/></svg>
+                Up to 5
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="1" y="6" width="12" height="6" rx="1"/><path d="M1 9h12M4 6V4.5h6V6"/></svg>
+                3 cabins
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 2L4 8a3 3 0 006 0L7 2z"/></svg>
+                2 heads
+              </span>
+            </div>
+            <div class="card-amenities">
+              <span class="chip">Snorkeling</span>
+              <span class="chip">Kayak</span>
+              <span class="chip">SUP</span>
+              <span class="chip">WiFi</span>
+              <span class="chip">Fans</span>
+            </div>
+            <div class="card-modalities">
+              <span class="pill pill-navy">Private</span>
+              <span class="pill pill-teal">Shared</span>
+            </div>
+            <p class="card-price"><strong>From $900</strong>/night</p>
+            <a href="https://wa.me/50763693628?text=I'm%20interested%20in%20Sun%20Odyssey%20YU" class="btn-enquire" target="_blank" rel="noopener" aria-label="Enquire about Sun Odyssey YU on WhatsApp">Enquire</a>
+          </div>
+        </article>
+
+      </div><!-- /budget-grid -->
+    </div>
+  </section>
+
+  <!-- ── MID-RANGE TIER ── -->
+  <section class="fleet-section" id="mid" aria-labelledby="tier-mid-h">
+    <div class="fleet-section-inner">
+      <div class="tier-header" data-animate>
+        <span class="eyebrow">Tier 2</span>
+        <h2 id="tier-mid-h">Mid-<span class="accent">Range</span></h2>
+        <div class="tier-divider"></div>
+      </div>
+      <div class="fleet-grid" id="mid-grid">
+
+        <!-- Lagoon DC -->
+        <article class="fleet-card-item" data-type="catamaran" data-tier="mid" data-style="both" data-animate>
+          <div class="card-img-wrap">
+            <div class="card-placeholder">Lagoon DC</div>
+          </div>
+          <div class="card-body">
+            <p class="card-pseudo">Lagoon DC</p>
+            <p class="card-sub">Catamaran &middot; 40 ft</p>
+            <div class="card-meta">
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="4.5" r="2.5"/><path d="M2 13c0-2.76 2.24-5 5-5s5 2.24 5 5"/></svg>
+                Up to 8
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="1" y="6" width="12" height="6" rx="1"/><path d="M1 9h12M4 6V4.5h6V6"/></svg>
+                4 cabins
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 2L4 8a3 3 0 006 0L7 2z"/></svg>
+                4 heads
+              </span>
+            </div>
+            <div class="card-amenities">
+              <span class="chip">Snorkeling</span>
+              <span class="chip">Kayak</span>
+              <span class="chip">SUP</span>
+              <span class="chip">WiFi</span>
+              <span class="chip">Fans</span>
+            </div>
+            <div class="card-modalities">
+              <span class="pill pill-navy">Private</span>
+              <span class="pill pill-teal">Shared</span>
+            </div>
+            <p class="card-price"><strong>From $1,000</strong>/night</p>
+            <a href="https://wa.me/50763693628?text=I'm%20interested%20in%20Lagoon%20DC" class="btn-enquire" target="_blank" rel="noopener" aria-label="Enquire about Lagoon DC on WhatsApp">Enquire</a>
+          </div>
+        </article>
+
+        <!-- Lagoon FA -->
+        <article class="fleet-card-item" data-type="catamaran" data-tier="mid" data-style="private-only" data-animate>
+          <div class="card-img-wrap">
+            <div class="card-placeholder">Lagoon FA</div>
+          </div>
+          <div class="card-body">
+            <p class="card-pseudo">Lagoon FA</p>
+            <p class="card-sub">Catamaran &middot; 57 ft</p>
+            <div class="card-meta">
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="4.5" r="2.5"/><path d="M2 13c0-2.76 2.24-5 5-5s5 2.24 5 5"/></svg>
+                Up to 12
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="1" y="6" width="12" height="6" rx="1"/><path d="M1 9h12M4 6V4.5h6V6"/></svg>
+                6 cabins
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 2L4 8a3 3 0 006 0L7 2z"/></svg>
+                6 heads
+              </span>
+            </div>
+            <div class="card-amenities">
+              <span class="chip">Snorkeling</span>
+              <span class="chip">SUP</span>
+              <span class="chip">WiFi</span>
+              <span class="chip">Fans</span>
+              <span class="chip">A/C</span>
+            </div>
+            <div class="card-modalities">
+              <span class="pill pill-navy">Private</span>
+            </div>
+            <p class="card-price"><strong>From $1,300</strong>/night</p>
+            <a href="https://wa.me/50763693628?text=I'm%20interested%20in%20Lagoon%20FA" class="btn-enquire" target="_blank" rel="noopener" aria-label="Enquire about Lagoon FA on WhatsApp">Enquire</a>
+          </div>
+        </article>
+
+        <!-- Lagoon GI -->
+        <article class="fleet-card-item" data-type="catamaran" data-tier="mid" data-style="both" data-animate>
+          <div class="card-img-wrap">
+            <div class="card-placeholder">Lagoon GI</div>
+          </div>
+          <div class="card-body">
+            <p class="card-pseudo">Lagoon GI</p>
+            <p class="card-sub">Catamaran &middot; 47 ft</p>
+            <div class="card-meta">
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="4.5" r="2.5"/><path d="M2 13c0-2.76 2.24-5 5-5s5 2.24 5 5"/></svg>
+                Up to 8
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="1" y="6" width="12" height="6" rx="1"/><path d="M1 9h12M4 6V4.5h6V6"/></svg>
+                4 cabins
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 2L4 8a3 3 0 006 0L7 2z"/></svg>
+                4 heads
+              </span>
+            </div>
+            <div class="card-amenities">
+              <span class="chip">Snorkeling</span>
+              <span class="chip">Kayak</span>
+              <span class="chip">SUP</span>
+              <span class="chip">WiFi</span>
+              <span class="chip">Fans</span>
+            </div>
+            <div class="card-modalities">
+              <span class="pill pill-navy">Private</span>
+              <span class="pill pill-teal">Shared</span>
+            </div>
+            <p class="card-price"><strong>From $1,200</strong>/night</p>
+            <a href="https://wa.me/50763693628?text=I'm%20interested%20in%20Lagoon%20GI" class="btn-enquire" target="_blank" rel="noopener" aria-label="Enquire about Lagoon GI on WhatsApp">Enquire</a>
+          </div>
+        </article>
+
+        <!-- Nautitech KA -->
+        <article class="fleet-card-item" data-type="catamaran" data-tier="mid" data-style="private-only" data-animate>
+          <div class="card-img-wrap">
+            <div class="card-placeholder">Nautitech KA</div>
+          </div>
+          <div class="card-body">
+            <p class="card-pseudo">Nautitech KA</p>
+            <p class="card-sub">Catamaran &middot; 39.5 ft</p>
+            <div class="card-meta">
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="4.5" r="2.5"/><path d="M2 13c0-2.76 2.24-5 5-5s5 2.24 5 5"/></svg>
+                Up to 6
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="1" y="6" width="12" height="6" rx="1"/><path d="M1 9h12M4 6V4.5h6V6"/></svg>
+                3 cabins
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 2L4 8a3 3 0 006 0L7 2z"/></svg>
+                2 heads
+              </span>
+            </div>
+            <div class="card-amenities">
+              <span class="chip">Snorkeling</span>
+              <span class="chip">SUP</span>
+              <span class="chip">WiFi</span>
+              <span class="chip">Fans</span>
+            </div>
+            <div class="card-modalities">
+              <span class="pill pill-navy">Private</span>
+            </div>
+            <p class="card-price"><strong>From $1,000</strong>/night</p>
+            <a href="https://wa.me/50763693628?text=I'm%20interested%20in%20Nautitech%20KA" class="btn-enquire" target="_blank" rel="noopener" aria-label="Enquire about Nautitech KA on WhatsApp">Enquire</a>
+          </div>
+        </article>
+
+        <!-- Venezia SW -->
+        <article class="fleet-card-item" data-type="catamaran" data-tier="mid" data-style="both" data-animate>
+          <div class="card-img-wrap">
+            <div class="card-placeholder">Venezia SW</div>
+          </div>
+          <div class="card-body">
+            <p class="card-pseudo">Venezia SW</p>
+            <p class="card-sub">Catamaran &middot; 42 ft</p>
+            <div class="card-meta">
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="4.5" r="2.5"/><path d="M2 13c0-2.76 2.24-5 5-5s5 2.24 5 5"/></svg>
+                Up to 8
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="1" y="6" width="12" height="6" rx="1"/><path d="M1 9h12M4 6V4.5h6V6"/></svg>
+                3 cabins
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 2L4 8a3 3 0 006 0L7 2z"/></svg>
+                2 heads
+              </span>
+            </div>
+            <div class="card-amenities">
+              <span class="chip">Snorkeling</span>
+              <span class="chip">Kayak</span>
+              <span class="chip">SUP</span>
+              <span class="chip">WiFi</span>
+              <span class="chip">Fans</span>
+              <span class="chip">A/C</span>
+            </div>
+            <div class="card-modalities">
+              <span class="pill pill-navy">Private</span>
+              <span class="pill pill-teal">Shared</span>
+            </div>
+            <p class="card-price"><strong>From $950</strong>/night</p>
+            <a href="https://wa.me/50763693628?text=I'm%20interested%20in%20Venezia%20SW" class="btn-enquire" target="_blank" rel="noopener" aria-label="Enquire about Venezia SW on WhatsApp">Enquire</a>
+          </div>
+        </article>
+
+        <!-- Frers RE -->
+        <article class="fleet-card-item" data-type="monohull" data-tier="mid" data-style="private-only" data-animate>
+          <div class="card-img-wrap">
+            <div class="card-placeholder">Frers RE</div>
+          </div>
+          <div class="card-body">
+            <p class="card-pseudo">Frers RE</p>
+            <p class="card-sub">Monohull &middot; 73 ft</p>
+            <div class="card-meta">
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="4.5" r="2.5"/><path d="M2 13c0-2.76 2.24-5 5-5s5 2.24 5 5"/></svg>
+                Up to 5
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="1" y="6" width="12" height="6" rx="1"/><path d="M1 9h12M4 6V4.5h6V6"/></svg>
+                2 cabins
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 2L4 8a3 3 0 006 0L7 2z"/></svg>
+                2 heads
+              </span>
+            </div>
+            <div class="card-amenities">
+              <span class="chip">Snorkeling</span>
+              <span class="chip">Kayak</span>
+              <span class="chip">SUP</span>
+              <span class="chip">WiFi</span>
+              <span class="chip">Fans</span>
+              <span class="chip">A/C</span>
+            </div>
+            <div class="card-modalities">
+              <span class="pill pill-navy">Private</span>
+            </div>
+            <p class="card-price"><strong>From $850</strong>/night</p>
+            <a href="https://wa.me/50763693628?text=I'm%20interested%20in%20Frers%20RE" class="btn-enquire" target="_blank" rel="noopener" aria-label="Enquire about Frers RE on WhatsApp">Enquire</a>
+          </div>
+        </article>
+
+        <!-- Lagoon SP -->
+        <article class="fleet-card-item" data-type="catamaran" data-tier="mid" data-style="private-only" data-animate>
+          <div class="card-img-wrap">
+            <div class="card-placeholder">Lagoon SP</div>
+          </div>
+          <div class="card-body">
+            <p class="card-pseudo">Lagoon SP</p>
+            <p class="card-sub">Catamaran &middot; 55 ft</p>
+            <div class="card-meta">
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="4.5" r="2.5"/><path d="M2 13c0-2.76 2.24-5 5-5s5 2.24 5 5"/></svg>
+                Up to 9
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="1" y="6" width="12" height="6" rx="1"/><path d="M1 9h12M4 6V4.5h6V6"/></svg>
+                4 cabins
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 2L4 8a3 3 0 006 0L7 2z"/></svg>
+                4 heads
+              </span>
+            </div>
+            <div class="card-amenities">
+              <span class="chip">Snorkeling</span>
+              <span class="chip">Kayak</span>
+              <span class="chip">SUP</span>
+              <span class="chip">WiFi</span>
+              <span class="chip">Fans</span>
+              <span class="chip">A/C</span>
+            </div>
+            <div class="card-modalities">
+              <span class="pill pill-navy">Private</span>
+            </div>
+            <p class="card-price"><strong>From $1,250</strong>/night</p>
+            <a href="https://wa.me/50763693628?text=I'm%20interested%20in%20Lagoon%20SP" class="btn-enquire" target="_blank" rel="noopener" aria-label="Enquire about Lagoon SP on WhatsApp">Enquire</a>
+          </div>
+        </article>
+
+      </div><!-- /mid-grid -->
+    </div>
+  </section>
+
+  <!-- ── LUXURY TIER ── -->
+  <section class="fleet-section" id="luxury" aria-labelledby="tier-luxury-h">
+    <div class="fleet-section-inner">
+      <div class="tier-header" data-animate>
+        <span class="eyebrow">Tier 3</span>
+        <h2 id="tier-luxury-h"><span class="accent">Luxury</span></h2>
+        <div class="tier-divider"></div>
+      </div>
+      <div class="fleet-grid" id="luxury-grid">
+
+        <!-- Lagoon AV -->
+        <article class="fleet-card-item" data-type="catamaran" data-tier="luxury" data-style="both" data-animate>
+          <div class="card-img-wrap">
+            <div class="card-placeholder">Lagoon AV</div>
+          </div>
+          <div class="card-body">
+            <p class="card-pseudo">Lagoon AV</p>
+            <p class="card-sub">Catamaran &middot; 42 ft</p>
+            <div class="card-meta">
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="4.5" r="2.5"/><path d="M2 13c0-2.76 2.24-5 5-5s5 2.24 5 5"/></svg>
+                Up to 8
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="1" y="6" width="12" height="6" rx="1"/><path d="M1 9h12M4 6V4.5h6V6"/></svg>
+                4 cabins
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 2L4 8a3 3 0 006 0L7 2z"/></svg>
+                4 heads
+              </span>
+            </div>
+            <div class="card-amenities">
+              <span class="chip">Snorkeling</span>
+              <span class="chip">SUP</span>
+              <span class="chip">WiFi</span>
+              <span class="chip">Fans</span>
+            </div>
+            <div class="card-modalities">
+              <span class="pill pill-navy">Private</span>
+              <span class="pill pill-teal">Shared</span>
+            </div>
+            <p class="card-price"><strong>From $1,400</strong>/night</p>
+            <a href="https://wa.me/50763693628?text=I'm%20interested%20in%20Lagoon%20AV" class="btn-enquire" target="_blank" rel="noopener" aria-label="Enquire about Lagoon AV on WhatsApp">Enquire</a>
+          </div>
+        </article>
+
+        <!-- Lagoon CL -->
+        <article class="fleet-card-item" data-type="catamaran" data-tier="luxury" data-style="private-only" data-animate>
+          <div class="card-img-wrap">
+            <div class="card-placeholder">Lagoon CL</div>
+          </div>
+          <div class="card-body">
+            <p class="card-pseudo">Lagoon CL</p>
+            <p class="card-sub">Catamaran &middot; 45 ft</p>
+            <div class="card-meta">
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="4.5" r="2.5"/><path d="M2 13c0-2.76 2.24-5 5-5s5 2.24 5 5"/></svg>
+                Up to 8
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="1" y="6" width="12" height="6" rx="1"/><path d="M1 9h12M4 6V4.5h6V6"/></svg>
+                4 cabins
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 2L4 8a3 3 0 006 0L7 2z"/></svg>
+                4 heads
+              </span>
+            </div>
+            <div class="card-amenities">
+              <span class="chip">Snorkeling</span>
+              <span class="chip">SUP</span>
+              <span class="chip">WiFi</span>
+              <span class="chip">Fans</span>
+              <span class="chip">A/C</span>
+            </div>
+            <div class="card-modalities">
+              <span class="pill pill-navy">Private</span>
+            </div>
+            <p class="card-price"><strong>From $1,500</strong>/night</p>
+            <a href="https://wa.me/50763693628?text=I'm%20interested%20in%20Lagoon%20CL" class="btn-enquire" target="_blank" rel="noopener" aria-label="Enquire about Lagoon CL on WhatsApp">Enquire</a>
+          </div>
+        </article>
+
+        <!-- Lagoon FG -->
+        <article class="fleet-card-item" data-type="catamaran" data-tier="luxury" data-style="private-only" data-animate>
+          <div class="card-img-wrap">
+            <div class="card-placeholder">Lagoon FG</div>
+          </div>
+          <div class="card-body">
+            <p class="card-pseudo">Lagoon FG</p>
+            <p class="card-sub">Catamaran &middot; 55 ft</p>
+            <div class="card-meta">
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="4.5" r="2.5"/><path d="M2 13c0-2.76 2.24-5 5-5s5 2.24 5 5"/></svg>
+                Up to 8
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="1" y="6" width="12" height="6" rx="1"/><path d="M1 9h12M4 6V4.5h6V6"/></svg>
+                4 cabins
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 2L4 8a3 3 0 006 0L7 2z"/></svg>
+                4 heads
+              </span>
+            </div>
+            <div class="card-amenities">
+              <span class="chip">Snorkeling</span>
+              <span class="chip">Kayak</span>
+              <span class="chip">SUP</span>
+              <span class="chip">WiFi</span>
+              <span class="chip">Fans</span>
+            </div>
+            <div class="card-modalities">
+              <span class="pill pill-navy">Private</span>
+            </div>
+            <p class="card-price"><strong>From $1,400</strong>/night</p>
+            <a href="https://wa.me/50763693628?text=I'm%20interested%20in%20Lagoon%20FG" class="btn-enquire" target="_blank" rel="noopener" aria-label="Enquire about Lagoon FG on WhatsApp">Enquire</a>
+          </div>
+        </article>
+
+        <!-- Lagoon LI -->
+        <article class="fleet-card-item" data-type="catamaran" data-tier="luxury" data-style="private-only" data-animate>
+          <div class="card-img-wrap">
+            <div class="card-placeholder">Lagoon LI</div>
+          </div>
+          <div class="card-body">
+            <p class="card-pseudo">Lagoon LI</p>
+            <p class="card-sub">Catamaran &middot; 56 ft</p>
+            <div class="card-meta">
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="4.5" r="2.5"/><path d="M2 13c0-2.76 2.24-5 5-5s5 2.24 5 5"/></svg>
+                Up to 8
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="1" y="6" width="12" height="6" rx="1"/><path d="M1 9h12M4 6V4.5h6V6"/></svg>
+                4 cabins
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 2L4 8a3 3 0 006 0L7 2z"/></svg>
+                4 heads
+              </span>
+            </div>
+            <div class="card-amenities">
+              <span class="chip">Snorkeling</span>
+              <span class="chip">Kayak</span>
+              <span class="chip">SUP</span>
+              <span class="chip">WiFi</span>
+              <span class="chip">Fans</span>
+              <span class="chip">A/C</span>
+              <span class="chip">TV</span>
+              <span class="chip">Workspace</span>
+            </div>
+            <div class="card-modalities">
+              <span class="pill pill-navy">Private</span>
+            </div>
+            <p class="card-price"><strong>From $1,900</strong>/night</p>
+            <a href="https://wa.me/50763693628?text=I'm%20interested%20in%20Lagoon%20LI" class="btn-enquire" target="_blank" rel="noopener" aria-label="Enquire about Lagoon LI on WhatsApp">Enquire</a>
+          </div>
+        </article>
+
+        <!-- Lagoon NO -->
+        <article class="fleet-card-item" data-type="catamaran" data-tier="luxury" data-style="both" data-animate>
+          <div class="card-img-wrap">
+            <div class="card-placeholder">Lagoon NO</div>
+          </div>
+          <div class="card-body">
+            <p class="card-pseudo">Lagoon NO</p>
+            <p class="card-sub">Catamaran &middot; 57 ft</p>
+            <div class="card-meta">
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="4.5" r="2.5"/><path d="M2 13c0-2.76 2.24-5 5-5s5 2.24 5 5"/></svg>
+                Up to 8
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="1" y="6" width="12" height="6" rx="1"/><path d="M1 9h12M4 6V4.5h6V6"/></svg>
+                4 cabins
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 2L4 8a3 3 0 006 0L7 2z"/></svg>
+                4 ensuite
+              </span>
+            </div>
+            <div class="card-amenities">
+              <span class="chip">Snorkeling</span>
+              <span class="chip">Kayak</span>
+              <span class="chip">SUP</span>
+              <span class="chip">WiFi</span>
+              <span class="chip">Fans</span>
+              <span class="chip">A/C opt.</span>
+            </div>
+            <div class="card-modalities">
+              <span class="pill pill-navy">Private</span>
+              <span class="pill pill-teal">Shared</span>
+            </div>
+            <p class="card-price"><strong>From $1,400</strong>/night</p>
+            <a href="https://wa.me/50763693628?text=I'm%20interested%20in%20Lagoon%20NO" class="btn-enquire" target="_blank" rel="noopener" aria-label="Enquire about Lagoon NO on WhatsApp">Enquire</a>
+          </div>
+        </article>
+
+        <!-- Lagoon YO -->
+        <article class="fleet-card-item" data-type="catamaran" data-tier="luxury" data-style="private-only" data-animate>
+          <div class="card-img-wrap">
+            <div class="card-placeholder">Lagoon YO</div>
+          </div>
+          <div class="card-body">
+            <p class="card-pseudo">Lagoon YO</p>
+            <p class="card-sub">Catamaran &middot; 44 ft</p>
+            <div class="card-meta">
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="4.5" r="2.5"/><path d="M2 13c0-2.76 2.24-5 5-5s5 2.24 5 5"/></svg>
+                Up to 8
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="1" y="6" width="12" height="6" rx="1"/><path d="M1 9h12M4 6V4.5h6V6"/></svg>
+                4 cabins
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 2L4 8a3 3 0 006 0L7 2z"/></svg>
+                4 heads
+              </span>
+            </div>
+            <div class="card-amenities">
+              <span class="chip">Snorkeling</span>
+              <span class="chip">Kayak</span>
+              <span class="chip">SUP</span>
+              <span class="chip">WiFi</span>
+              <span class="chip">Fans</span>
+            </div>
+            <div class="card-modalities">
+              <span class="pill pill-navy">Private</span>
+            </div>
+            <p class="card-price"><strong>From $1,200</strong>/night</p>
+            <a href="https://wa.me/50763693628?text=I'm%20interested%20in%20Lagoon%20YO" class="btn-enquire" target="_blank" rel="noopener" aria-label="Enquire about Lagoon YO on WhatsApp">Enquire</a>
+          </div>
+        </article>
+
+        <!-- Salina ZE -->
+        <article class="fleet-card-item" data-type="catamaran" data-tier="luxury" data-style="private-only" data-animate>
+          <div class="card-img-wrap">
+            <div class="card-placeholder">Salina ZE</div>
+          </div>
+          <div class="card-body">
+            <p class="card-pseudo">Salina ZE</p>
+            <p class="card-sub">Catamaran &middot; 48 ft</p>
+            <div class="card-meta">
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="4.5" r="2.5"/><path d="M2 13c0-2.76 2.24-5 5-5s5 2.24 5 5"/></svg>
+                Up to 10
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="1" y="6" width="12" height="6" rx="1"/><path d="M1 9h12M4 6V4.5h6V6"/></svg>
+                4 cabins
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 2L4 8a3 3 0 006 0L7 2z"/></svg>
+                4 heads
+              </span>
+            </div>
+            <div class="card-amenities">
+              <span class="chip">Snorkeling</span>
+              <span class="chip">Kayak</span>
+              <span class="chip">SUP</span>
+              <span class="chip">WiFi</span>
+              <span class="chip">Fans</span>
+            </div>
+            <div class="card-modalities">
+              <span class="pill pill-navy">Private</span>
+            </div>
+            <p class="card-price"><strong>From $2,540</strong>/night</p>
+            <a href="https://wa.me/50763693628?text=I'm%20interested%20in%20Salina%20ZE" class="btn-enquire" target="_blank" rel="noopener" aria-label="Enquire about Salina ZE on WhatsApp">Enquire</a>
+          </div>
+        </article>
+
+      </div><!-- /luxury-grid -->
+    </div>
+  </section>
+
+  <!-- ABOUT OUR FLEET -->
+  <section class="about-fleet" aria-labelledby="about-fleet-h">
+    <div class="about-fleet-inner">
+      <div data-animate>
+        <span class="eyebrow">About Our Fleet</span>
+        <h2 id="about-fleet-h">Handpicked boats.<br><span class="accent">Trusted crews.</span></h2>
+        <p>We Sail San Blas is a booking agency &mdash; we don&rsquo;t own boats. Every vessel in our catalog was selected after sailing with the crew, inspecting the boat, and verifying safety standards. Independent captains operate each charter; we handle everything else.</p>
+        <p>Our selection criteria: seaworthy condition, knowledgeable local crew, quality onboard amenities, and captains who genuinely know Guna Yala. If a boat doesn&rsquo;t meet our standard, it doesn&rsquo;t make the list.</p>
+      </div>
+      <div class="pricing-cols" data-animate>
+        <div class="pricing-col">
+          <span class="pricing-col-label">Private Charter</span>
+          <p class="pricing-col-value">from $200 <span style="font-size:0.65em;font-weight:500">pp/night</span></p>
+          <p class="pricing-col-desc">Exclusive use of the whole boat for your group. Budget to luxury tiers available.</p>
+        </div>
+        <div class="pricing-col">
+          <span class="pricing-col-label">All-Inclusive Shared</span>
+          <p class="pricing-col-value">from $200 <span style="font-size:0.65em;font-weight:500">pp/night</span></p>
+          <p class="pricing-col-desc">Join a small group on a curated shared charter. Upgraded meals and cocktails included.</p>
+        </div>
+        <div class="pricing-col">
+          <span class="pricing-col-label">Luxury Tier</span>
+          <p class="pricing-col-value">up to $950 <span style="font-size:0.65em;font-weight:500">pp/night</span></p>
+          <p class="pricing-col-desc">Top-of-fleet catamarans with A/C, premium finishes, and exclusive private itineraries.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final-cta" aria-labelledby="cta-h">
+    <div class="final-cta-inner" data-animate>
+      <span class="eyebrow">Ready to Sail</span>
+      <h2 id="cta-h">Find the right boat <span class="accent">for your trip</span></h2>
+      <p>Tell us your dates, group size, and what kind of experience you&rsquo;re after. We&rsquo;ll match you with the best available boat and give you a clear quote within 24 hours.</p>
+      <div class="cta-btn-row">
+        <a href="https://wa.me/50763693628" class="btn-primary" target="_blank" rel="noopener" aria-label="Contact us on WhatsApp">WhatsApp Us</a>
+        <a href="mailto:wesailsanblas@gmail.com" class="btn-navy" aria-label="Send us an email">Email Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="Logo.avif" alt="We Sail San Blas" height="36">
+          <p class="footer-tagline">Panama &middot; Guna Yala &middot; San Blas</p>
+        </div>
+        <div class="footer-col">
+          <h5>Charters</h5>
+          <ul>
+            <li><a href="catamaran.html">Catamaran</a></li>
+            <li><a href="sailboat.html">Sailboat</a></li>
+            <li><a href="private.html">Private</a></li>
+            <li><a href="shared.html">Shared</a></li>
+            <li><a href="all-inclusive.html">All-Inclusive</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>More</h5>
+          <ul>
+            <li><a href="fleet.html">Our Fleet</a></li>
+            <li><a href="transport.html">Transport</a></li>
+            <li><a href="blog.html">Blog</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <div class="footer-contact-item"><a href="https://wa.me/50763693628" target="_blank" rel="noopener">+507 6369 3628</a></div>
+          <div class="footer-contact-item"><a href="mailto:wesailsanblas@gmail.com">wesailsanblas@gmail.com</a></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 We Sail San Blas &middot; All rights reserved</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP -->
+  <a href="https://wa.me/50763693628" target="_blank" rel="noopener" class="wa-float" aria-label="Chat on WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="white" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <script>
+    /* ── NAVBAR SCROLL ── */
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('navbar--scrolled', window.scrollY > 20);
+    });
+
+    /* ── MOBILE MENU ── */
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const mobileMenuClose = document.getElementById('mobileMenuClose');
+
+    hamburger.addEventListener('click', () => {
+      mobileMenu.classList.add('open');
+      hamburger.setAttribute('aria-expanded', 'true');
+      document.body.style.overflow = 'hidden';
+    });
+    mobileMenuClose.addEventListener('click', () => {
+      mobileMenu.classList.remove('open');
+      hamburger.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    });
+
+    /* ── FILTERS ── */
+    const activeFilters = { type: 'all', tier: 'all', style: 'all' };
+
+    function applyFilters() {
+      const type = activeFilters.type;
+      const tier = activeFilters.tier;
+      const style = activeFilters.style;
+
+      document.querySelectorAll('.fleet-card-item').forEach(card => {
+        const typeMatch = type === 'all' || card.dataset.type === type;
+        const tierMatch = tier === 'all' || card.dataset.tier === tier;
+        let styleMatch = style === 'all';
+        if (!styleMatch) {
+          const cs = card.dataset.style;
+          if (style === 'private') styleMatch = cs === 'private-only' || cs === 'both';
+          if (style === 'shared')  styleMatch = cs === 'shared-only'  || cs === 'both';
+        }
+        card.classList.toggle('hidden', !(typeMatch && tierMatch && styleMatch));
+      });
+
+      document.querySelectorAll('.fleet-section').forEach(section => {
+        const visible = section.querySelectorAll('.fleet-card-item:not(.hidden)').length;
+        section.style.display = visible === 0 ? 'none' : '';
+      });
+    }
+
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const group = btn.dataset.filter;
+        const value = btn.dataset.value;
+        activeFilters[group] = value;
+        document.querySelectorAll(`.filter-btn[data-filter="${group}"]`).forEach(b => {
+          b.classList.toggle('active', b.dataset.value === value);
+        });
+        applyFilters();
+      });
+    });
+
+    /* ── STICKY FILTER SHADOW ── */
+    const filtersBar = document.getElementById('filtersBar');
+    const filtersObserver = new IntersectionObserver(
+      ([entry]) => filtersBar.classList.toggle('stuck', !entry.isIntersecting),
+      { threshold: 1, rootMargin: '-77px 0px 0px 0px' }
+    );
+    filtersObserver.observe(filtersBar);
+
+    /* ── SCROLL ANIMATIONS ── */
+    const animObserver = new IntersectionObserver(
+      entries => entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); animObserver.unobserve(e.target); } }),
+      { threshold: 0.1 }
+    );
+    document.querySelectorAll('[data-animate]').forEach(el => animObserver.observe(el));
+  </script>
+
+</body>
+</html>
